@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="greeting-card">
+            <label for="nameInput" class="name-label">Enter Your Name</label>
+            <input type="text" id="nameInput" placeholder="Type your name here" class="name-input">
+            <button id="greetBtn" class="greet-button">Greet</button>
+            <div id="greetingMessage" class="greeting-message"></div>
+        </div>
+    </div>
+    
+    <!-- Animation containers -->
+    <canvas id="confettiCanvas" class="animation-canvas"></canvas>
+    <div id="partyPopperContainer" class="party-popper-container"></div>
+    <div id="glowBurstContainer" class="glow-burst-container"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
